@@ -1,0 +1,13 @@
+{
+  "scripts": {
+    "dev": "npm run dev --prefix vite-project",
+    "build": "npm run build --prefix vite-project",
+    "preview": "npm run preview --prefix vite-project"
+  },
+  "dependencies": {
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^7.13.0",
+    "sass": "^1.97.3",
+    "sweetalert2": "^11.26.18"
+  }
+}
